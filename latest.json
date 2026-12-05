@@ -1,0 +1,9 @@
+{"version":"0.1.60","tag":"v0.1.60",
+  "artifacts": [
+    {"module":"catalex-service","os":"darwin","arch":"arm64","name":"catalex-service-0.1.60-darwin-arm64.tar.gz","sha256":"1bcde3f36af8262fa3cc4c01797f78556677abf5ef75e0b433e92f94744aa1d9","url":"https://downloads.catalex.co/v0.1.60/catalex-service-0.1.60-darwin-arm64.tar.gz"},
+    {"module":"catalex-web","os":"darwin","arch":"arm64","name":"catalex-web-0.1.60-darwin-arm64.tar.gz","sha256":"0db58e468c48d48263e29dea71e600d6a54776abf60d85c75f9b66ba4b6a32d5","url":"https://downloads.catalex.co/v0.1.60/catalex-web-0.1.60-darwin-arm64.tar.gz"},
+    {"module":"catalex","os":"darwin","arch":"arm64","name":"catalex-0.1.60-darwin-arm64.tar.gz","sha256":"f6fa40ba3072372207fb40bbd2ad915a98fbae373cff2cb11eb3cb4343dd8d23","url":"https://downloads.catalex.co/v0.1.60/catalex-0.1.60-darwin-arm64.tar.gz"},
+    {"module":"desktop","os":"darwin","arch":"arm64","name":"CatalEx-arm64.dmg","sha256":"84b4b8ad5639b4aa27eab5f9bf0ca39cf36dba455a2c50024fc93142c63694e2","url":"https://downloads.catalex.co/v0.1.60/CatalEx-arm64.dmg"}
+  ],
+  "images": []
+}
