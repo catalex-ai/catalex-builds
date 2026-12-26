@@ -1,0 +1,15 @@
+{"version":"0.1.79","tag":"v0.1.79",
+  "artifacts": [
+    {"module":"catalex-service","os":"darwin","arch":"arm64","name":"catalex-service-0.1.79-darwin-arm64.tar.gz","sha256":"90c04c797e4b2a610d9f221be2bcdf64e93d52a65beaa61b80b6f3c8da825c28","url":"https://downloads.catalex.co/v0.1.79/catalex-service-0.1.79-darwin-arm64.tar.gz"},
+    {"module":"catalex-web","os":"darwin","arch":"arm64","name":"catalex-web-0.1.79-darwin-arm64.tar.gz","sha256":"c3e1e57a2622cbb48cc1d457ec0a92852b3f33aa69e09be83821555878716202","url":"https://downloads.catalex.co/v0.1.79/catalex-web-0.1.79-darwin-arm64.tar.gz"},
+    {"module":"catalex","os":"darwin","arch":"arm64","name":"catalex-0.1.79-darwin-arm64.tar.gz","sha256":"a5dc03f81a6a8d76889f4bf1b56019ea253c5876300440deabfd1c7d13b36c76","url":"https://downloads.catalex.co/v0.1.79/catalex-0.1.79-darwin-arm64.tar.gz"},
+    {"module":"catalex-service","os":"linux","arch":"amd64","name":"catalex-service-0.1.79-linux-amd64.tar.gz","sha256":"6cb9a54ca95ccae6bd6fba392caf31539f786cb1271085b9c80fabccac3b3c63","url":"https://downloads.catalex.co/v0.1.79/catalex-service-0.1.79-linux-amd64.tar.gz"},
+    {"module":"catalex-web","os":"linux","arch":"amd64","name":"catalex-web-0.1.79-linux-amd64.tar.gz","sha256":"8e56476a737517a37acbe8958a50729146227a1ed379e9d82c84c78a277c00c6","url":"https://downloads.catalex.co/v0.1.79/catalex-web-0.1.79-linux-amd64.tar.gz"},
+    {"module":"catalex","os":"linux","arch":"amd64","name":"catalex-0.1.79-linux-amd64.tar.gz","sha256":"74083876177235c4bc03750fe3d10a5fa693dfbd417329d3626c9b95b3d6df5d","url":"https://downloads.catalex.co/v0.1.79/catalex-0.1.79-linux-amd64.tar.gz"},
+    {"module":"catalex-service","os":"linux","arch":"arm64","name":"catalex-service-0.1.79-linux-arm64.tar.gz","sha256":"1edbb896dcfbf7e54d0d094f95c1ae4dc4b709e8f9b1121a91e736361622e9ef","url":"https://downloads.catalex.co/v0.1.79/catalex-service-0.1.79-linux-arm64.tar.gz"},
+    {"module":"catalex-web","os":"linux","arch":"arm64","name":"catalex-web-0.1.79-linux-arm64.tar.gz","sha256":"df12d6c3929709d4bbe3ff3c0f3b19d29f4a30223f46eb631f377689bab8a454","url":"https://downloads.catalex.co/v0.1.79/catalex-web-0.1.79-linux-arm64.tar.gz"},
+    {"module":"catalex","os":"linux","arch":"arm64","name":"catalex-0.1.79-linux-arm64.tar.gz","sha256":"b200b06a0da3dfb75d4685661d91dbb57dfc13a839355ab0bcec773278f1d33d","url":"https://downloads.catalex.co/v0.1.79/catalex-0.1.79-linux-arm64.tar.gz"},
+    {"module":"desktop","os":"darwin","arch":"arm64","name":"CatalEx-arm64.dmg","sha256":"46f8b239f6d10301c433ab7b5bcadab4e2e14e0d8b1317c57817af3466b3014c","url":"https://downloads.catalex.co/v0.1.79/CatalEx-arm64.dmg"}
+  ],
+  "images": []
+}
